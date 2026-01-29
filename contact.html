@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Enes Bas</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+    <video autoplay muted loop playsinline id="bg-video">
+        <source src="greyc.mp4" type="video/mp4">
+    </video>
+
+    <div class="container">
+        <h1>Envoyez moi un mail !</h1>
+        <form action="https://formsubmit.co/enessab41@gmail.com" method="POST">
+            <input type="text" name="Name" placeholder="Full name" required>
+            <input type="email" name="Email" placeholder="Email" required>
+            <select name="Continent">
+                <option>Afrique</option>
+                <option>Europe</option>
+                <option>Asie</option>
+                <option>Océanie</option>
+                <option>Amérique du Nord</option>
+                <option>Amérique du Sud</option> 
+                <option>Antartique</option>
+            </select>
+            <textarea name="Message" placeholder="Message" required></textarea>
+            
+            <div class="btn-box">
+                <button type="submit" class="btn">Envoyer</button>
+                
+                <a href="index.html" class="btn">Retour</a>
+            </div>
+        </form>
+    </div>
+</body>
+</html>
